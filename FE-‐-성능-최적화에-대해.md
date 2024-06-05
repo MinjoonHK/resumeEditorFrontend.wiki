@@ -7,7 +7,7 @@
 
 ## ❌ 변경전
 
-## Code
+### Code
 
 ```tsx
 import { Routes, Route } from "react-router-dom";
@@ -86,7 +86,7 @@ export default App;
 
 ## ✔️ 변경후
 
-## Code
+### Code
 
 <p>React의 Lazy를 사용함으로써 사용자가 해당 컴포넌트에 접근할때만 다운로드 되도록 하였습니다.</p>
 
@@ -158,3 +158,9 @@ export default App;
 ![변경후](https://github.com/MinjoonHK/resumeEditorFrontend/assets/108560916/457dc8eb-2a48-4a70-b88e-391bf6c0f8a6)
 
 # 🛠️ Promise all
+
+<p>프로젝트를 진행하며 데이터를 여러 api에서 요청할 일이 많았습니다.</p>
+<p>문제가 된다고 처음으로 생각한 것은 어드민 페이지를 개발할 때 였습니다.</p>
+<p>어드민 페이지의 특성상 여러 데이터가 필요하였고 데이터를 기다리느라 페이지가 느리게 로드되는 것을 발견하였습니다. </p>
+<p>이를 Promise.all 을 활용하여 데이터 로딩을 병렬적으로 처리함으로써 개선 시킬수 있었습니다. </p>
+
