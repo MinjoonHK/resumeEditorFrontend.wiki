@@ -20,9 +20,9 @@
         
         **단점**: 구현 난이도가 있음
 </p>        
-3. 서버에서는 Secret key 대조를 통해 유저를 파악하고 통과하면 요청된 작업을 수행
-4. Access Token 의 기간(최소1분 - 최대60일)이 만료되었다면 클라이언트는 Refresh Token을 보냄
-5. Refresh Token 의 기간이 만료되지 않았다면 새로운 Access Token을 발급해줌
+<p>3. 서버에서는 Secret key 대조를 통해 유저를 파악하고 통과하면 요청된 작업을 수행</p>
+<p>4. Access Token 의 기간(최소1분 - 최대60일)이 만료되었다면 클라이언트는 Refresh Token을 보냄</p>
+<p>5. Refresh Token 의 기간이 만료되지 않았다면 새로운 Access Token을 발급해줌</p>
 
 ## ❓ localStorage & Header 방식 채택 이유
 
